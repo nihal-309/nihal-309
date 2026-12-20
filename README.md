@@ -6,8 +6,8 @@
 
 Building practical software with Python, LLM workflows, and full-stack web technologies.
 
-[![GitHub](https://img.shields.io/badge/GitHub-nihal--309-181717?style=for-the-badge&logo=github)](https://github.com/nihal-309)
-[![Projects](https://img.shields.io/badge/Explore-My_Projects-2ea44f?style=for-the-badge&logo=github)](#featured-projects)
+[![Email](https://img.shields.io/badge/Email-nihal1362003%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nihal1362003@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nihal-jonnagadla/)
 
 </div>
 
